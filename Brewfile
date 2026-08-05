@@ -1,7 +1,6 @@
-tap "aovestdipaperino/tap"
+tap "aovestdipaperino/tap", trusted: true
 tap "buo/cask-upgrade", trusted: true
 tap "felixkratz/formulae", trusted: true
-tap "kchromik/apps"
 tap "nikitabobko/tap", trusted: true
 tap "osx-cross/arm", trusted: true
 tap "osx-cross/avr", trusted: true
@@ -33,9 +32,11 @@ brew "cask"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
 brew "clang-format"
 # Container runtimes on MacOS (and Linux) with minimal setup
-brew "colima"
+brew "colima", restart_service: :changed
 # Pack, ship and run any application as a lightweight container
 brew "docker"
+# Docker CLI plugin for extended build capabilities with BuildKit
+brew "docker-buildx"
 # Isolated development environments using Docker
 brew "docker-compose"
 # Convert text between DOS, UNIX, and Mac formats
@@ -72,6 +73,8 @@ brew "jq"
 brew "openjdk"
 # Anti-bikeshedding Kotlin linter with built-in formatter
 brew "ktlint"
+# Lazier way to manage everything docker
+brew "lazydocker"
 # Simple terminal UI for git commands
 brew "lazygit"
 # Sophisticated file transfer program
@@ -108,6 +111,8 @@ brew "pipx"
 brew "pkgconf"
 # Tab completion for Python argparse
 brew "python-argcomplete"
+# Python interface to Tcl/Tk
+brew "python-tk@3.14"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
 # Interpreted, interactive, object-oriented programming language
@@ -124,6 +129,8 @@ brew "rcm"
 brew "restic"
 # 7-Zip is a file archiver with a high compression ratio
 brew "sevenzip"
+# Compressed read-only file system for Linux
+brew "squashfs"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Change macOS audio source from the command-line
@@ -144,8 +151,8 @@ brew "wireshark"
 brew "xcbeautify"
 # Tool for managing your YubiKey configuration
 brew "ykman"
-# Code intelligence tool that builds semantic knowledge graphs from source code
-brew "aovestdipaperino/tap/tokensave", trusted: true
+# A window border system for macOS
+brew "felixkratz/formulae/borders"
 # Custom macOS statusbar with shell plugin, interaction and graph support
 brew "felixkratz/formulae/sketchybar"
 # AeroSpace is an i3-like tiling window manager for macOS
@@ -160,14 +167,14 @@ cask "android-platform-tools"
 cask "balenaetcher"
 # Utility improving 3rd party mouse performance and functionalities
 cask "bettermouse"
+# Desktop password and login vault
+cask "bitwarden"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code"
 # Voice and text chat software
 cask "discord"
-# Elgato FACECAM configuration tool
-cask "elgato-camera-hub"
 # Web browser
 cask "firefox"
 cask "font-fira-code"
@@ -184,12 +191,16 @@ cask "garmin-express"
 cask "gimp"
 # Web browser
 cask "google-chrome"
+# Speech to text application
+cask "handy"
 # Utility to hide menu bar items
 cask "hiddenbar"
 # Vector graphics editor
 cask "inkscape"
 # Java IDE by JetBrains
 cask "intellij-idea"
+# Electronics design automation suite
+cask "kicad"
 # GPU-based terminal emulator
 cask "kitty"
 # Software for Logitech devices
@@ -202,12 +213,12 @@ cask "middleclick"
 cask "monitorcontrol"
 # GameStream client
 cask "moonlight"
-# Handy utility to manage and customize the notch area
-cask "notchnook"
 # Simple application that will prevent iTunes or Apple Music from launching
 cask "notunes"
 # Android file transfer
 cask "openmtp"
+# Programmable solid 3D CAD modeller
+cask "openscad"
 # Sound and audio controller
 cask "proxy-audio-device"
 # Control your tools with a few keystrokes
@@ -236,8 +247,6 @@ cask "tor-browser"
 cask "visual-studio-code"
 # Multimedia player
 cask "vlc"
-# Menu bar speech-to-text powered by whisper.cpp, running entirely on-device
-cask "kchromik/apps/whisperbar", trusted: true
 # Network protocol analyzer
 cask "wireshark-app"
 # Full-featured companion app to the YubiKey
@@ -245,7 +254,6 @@ cask "yubico-authenticator"
 mas "Amphetamine", id: 937984704
 mas "AusweisApp", id: 948660805
 mas "BikeControl", id: 6753721284
-mas "Bitwarden", id: 1352778147
 mas "Color Picker", id: 1545870783
 mas "Command X", id: 6448461551
 mas "Endurance", id: 1590043284
@@ -255,8 +263,8 @@ mas "Microsoft Word", id: 462054704
 mas "MyWhoosh", id: 1498889644
 mas "Pure Paste", id: 1611378436
 mas "Saber", id: 1671523739
-mas "The Unarchiver 2", id: 425424353
 mas "WireGuard", id: 1451685025
+mas "Xcode", id: 497799835
 vscode "alefragnani.project-manager"
 vscode "anthropic.claude-code"
 vscode "codezombiech.gitignore"
