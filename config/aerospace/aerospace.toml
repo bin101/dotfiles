@@ -76,8 +76,8 @@ on-mode-changed = []
     inner.horizontal = 20
     inner.vertical =   20
     outer.left =       20
-    outer.bottom =     20
-    outer.top =        [{ monitor."built-in" = 5 }, 40]
+    outer.bottom =     10
+    outer.top =        [{ monitor."built-in" = 5 }, 45]
     outer.right =      20
 
 
@@ -138,7 +138,7 @@ on-mode-changed = []
     alt-shift-s = 'exec-and-forget screencapture -i -c'
 
     # programm shortcuts
-    cmd-enter = 'exec-and-forget kitty -d ~'
+    cmd-enter = 'exec-and-forget open -na kitty'
     cmd-alt-space = 'exec-and-forget open -a Finder.app'
 
     # Disable annoying and useless "hide application" shortcut
@@ -194,7 +194,11 @@ on-mode-changed = []
 [[on-window-detected]]
     if.app-id = 'com.apple.TextEdit'
     run = ['layout floating']
-    
+
+[[on-window-detected]]
+    if.app-name-regex-substring = 'ausweisapp'
+    run = ['layout floating']
+
 
 # programm workspace rules
 ## 1
@@ -226,6 +230,10 @@ on-mode-changed = []
 
 [[on-window-detected]]
     if.app-name-regex-substring = 'jellyfin'
+    run = ['move-node-to-workspace 2']
+
+[[on-window-detected]]
+    if.app-name-regex-substring = 'jellium'
     run = ['move-node-to-workspace 2']
 
 ## 3
