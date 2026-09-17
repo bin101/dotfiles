@@ -73,12 +73,12 @@ on-mode-changed = []
 #                 Monitor pattern is the same as for 'workspace-to-monitor-force-assignment'.
 #                 See: https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [gaps]
-    inner.horizontal = 20
-    inner.vertical =   20
-    outer.left =       20
+    inner.horizontal = 15
+    inner.vertical =   15
+    outer.left =       10
     outer.bottom =     10
-    outer.top =        [{ monitor."built-in" = 5 }, 45]
-    outer.right =      20
+    outer.top =        [{ monitor."built-in" = 10 }, 45]
+    outer.right =      10
 
 
 # All possible keys:
@@ -206,11 +206,6 @@ on-mode-changed = []
     if.app-name-regex-substring = 'chrome'
     run = ['move-node-to-workspace 1']
 
-[[on-window-detected]]
-    if.app-name-regex-substring = 'outlook'
-    if.window-title-regex-substring = 'reminder'
-    run = ['move-node-to-workspace 1']
-
 ## 2
 [[on-window-detected]]
     if.app-name-regex-substring = 'code'
@@ -256,10 +251,6 @@ on-mode-changed = []
 ## 4
 [[on-window-detected]]
     if.app-name-regex-substring = 'mail'
-    run = ['move-node-to-workspace 4']
-
-[[on-window-detected]]
-    if.app-name-regex-substring = 'outlook'
     run = ['move-node-to-workspace 4']
 
 [[on-window-detected]]
