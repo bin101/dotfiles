@@ -12,7 +12,8 @@ function lg()
 }
 
 function chpwd() {
-  ls
+  # nur in interaktiven Shells: in nicht-interaktiven (Skripte, Tools) blockiert eza sonst
+  [[ -o interactive ]] && ls
 }
 
 function suyabai() {
