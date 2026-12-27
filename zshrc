@@ -22,8 +22,6 @@ fi
 if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
   FPATH="${HOMEBREW_PREFIX}/share/zsh/site-functions:${FPATH}"
 fi
-export HOMEBREW_NO_ENV_HINTS=TRUE
-export HOMEBREW_DOWNLOAD_CONCURRENCY=auto
 
 # antidote
 # Clone antidote if necessary.
