@@ -16,7 +16,7 @@ alias more='less'
 alias nano='nano -w'
 alias ssh="TERM=xterm-256color ssh"
 
-alias bb="brew upgrade && brew cu --include-mas && brew cleanup"
+alias bb='mas upgrade && brew upgrade'
 alias brewfile='brew bundle dump --file=~/.dotfiles/Brewfile --force'
 
 alias ls='eza -hg --git -o --icons'
@@ -40,3 +40,7 @@ alias restartaudio="sudo launchctl kickstart -k system/com.apple.audio.coreaudio
 alias disable-autoboot="sudo nvram BootPreference=%00"
 alias start='export GNUPGHOME=~/tmp && cd ~/tmp && cat public| pbcopy'
 alias decrypt='pbpaste | gpg --decrypt --quiet'
+
+alias pclaude='CLAUDE_CONFIG_DIR=~/.claude_priv /Users/jensvanalmsick/.local/bin/claude'
+alias aclaude='CLAUDE_CONFIG_DIR=~/.claude /Users/jensvanalmsick/.local/bin/claude'
+alias claude="echo 'Use specific commands: aclaude or pclaude'"
